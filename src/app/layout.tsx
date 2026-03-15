@@ -18,8 +18,8 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: "Resonance",
-    template: "%s | Resonance"
+    default: "Voicy",
+    template: "%s | Voicy"
   },
   description: "AI-powered text-to-speech and voice cloning platform",
 };
